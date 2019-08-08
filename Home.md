@@ -1,7 +1,7 @@
 # Fencing solution
 
 This application is intended as an amendment or new product of the fencing.org.nz site.
-This is currently a side project of mine.
+This is currently a side project.
 
 The application addresses the following use cases:
 ## Use Case 1:
